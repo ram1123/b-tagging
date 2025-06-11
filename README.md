@@ -4,23 +4,28 @@ Welcome to the Tagging Short Exercise for CMSDAS 2025!
 
 ## Intro
 A set of slides with introductory material, definitions, useful links is available on [Indico](https://indico.cern.ch/event/1443889/sessions/560661/attachments/2913418/5112216/HATS2024.pdf).
-<!-- ## Setup with SWAN
-Connect to https://swan.cern.ch/
 
-If you are a participant of CMSPO&DAS@Hamburg 2023 for this POG exercise, chances are all you need to do is to go to pick the default environment (no additional environment script necessary, no paths), choose 10GB memory, and then navigate to Share -> Projects shared with me to find the project called „CMS-PODAS-2023-POG-Ex-BTV“. Pick this project, it will contain all the relevant notebooks for the exercises.
+### Option 1: Setup with CERN SWAN (recommended)
 
-If you come here independently, no need to worry. Start similar, pick the default environment, choose 10GB memory, click the Console symbol on the top navigation bar ("New terminal") and proceed with these commands:
-1. Checkout the exercise repository into new directory (example directory given below for convenience)
-```shell
-mkdir -p ~/SWAN_projects/POG-Exercises
-cd ~/SWAN_projects/POG-Exercises
-git clone https://gitlab.cern.ch/cms-podas23/pog/b-tagging.git -b podas
+Swan is a CERN project that lets a user play around with ipython/jupyter notebooks stored on CERN eos/CERNBox from the web broser itself.
+
+- Navigate to [https://swan.cern.ch/](https://swan.cern.ch/) and log in with CERN credentials.
+- Start a new session with default settings. This may take a few seconds to load.
+- Add a new project. Name it something like "CMSDAS2025" and enter the project directory.
+- We will clone the B-Tagging exercise git repo using the command line. So open the SWAN terminal withing your browser by clicking on the terminal icon (>\_) on the top right.
+- The terminal should open in a new browser tab with your eos directory as the present working directory. Verify this with `pwd`.
+- Enter your new project directory with `cd SWAN_projects/CMSDAS2025`.
+- Now clone the exercise git with
 ```
-2. Start ipython notebooks via SWAN  
-You can now go back to the browser tab you started with that holds your SWAN projects. Navigate to the recently cloned directory and open the individual exercises from the `notebooks` folder. -->
+git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025IITH
+```
+- All set! Now you can go back to the other interactive SWAN browser tab of your browser and navigate into the subdirectories.
 
-### Option 1: Setup with Purdue AF
 
+### Option 2: Setup with Purdue AF
+
+<details>
+  <summary>Click here if you want to set things up on Purdue AF instead of SWAN...</summary>
 
 - Navigate to the [Purdue AF website](https://analysis-facility.physics.purdue.edu/) and click “Login to Purdue Analysis Facility”.
 - On the CILogon page, choose CERN account to log in (using Fermilab or Purdue credentials is also possible).
@@ -43,9 +48,10 @@ python -m ipykernel install --user --name=FTAG-Tutorial
 ```
 
 - Go back to the file browser and navigate to `b-tagging/notebooks`. Your exercise notebooks are available here. Open the first notebook to start the exercise.
+</details>
 
 
-### Option 2: Setup with lxplus (slower, not recommended)
+### Option 3: Setup with lxplus (slower, not recommended)
 <details>
   <summary>Click here if you cannot set things up on Purdue AF...</summary>
 Perform these initial steps for the setup at lxplus (e.g. after doing `ssh -l your-lxplus-username@lxplus.cern.ch` from your own machine):
@@ -100,10 +106,11 @@ ssh -L XXXX:localhost:XXXX your-username@lxplusXYZ.cern.ch
 Now open your browser and paste the http-link you copied. Navigate to `notebooks` on your left panel.
 
 All packages to work with the exercises should be available from there, you don't need to use the terminal from now on, just keep the session open while you're working.
+    
 </details>
 
 
-### Option 3: Setup on EAF
+### Option 4: Setup on EAF
 <details>
   <summary>Click here if you cannot set things up on Purdue AF...</summary>
 
@@ -161,15 +168,22 @@ Learn how network performance is evaluated and which performance metrics play a 
 Scale Factors are essential before we can use taggers on real collision data. Explore one of the methods that are used to compare simulation and data and extract correction factors.
 ### Bonus
 Explore how performance depends on kinematic quantities related to the jet. This is one concept to keep in mind, differential distributions *do* matter (not only inclusive metrics), in this case explored for simple features like pseudorapidity and transverse momentum. Most likely you will also need to adapt to differentially measured scale factors (in bins of disciminators, though) when using such algorithms in an analysis.
+    
 ## Contact
 This session:
 
-**_Irene Dutta, 2025_**  
-:email: [irene.dutta@cern.ch](mailto:irene.dutta@cern.ch), :computer: [@irenedutta23](https://github.com/irenedutta23)
+**_Spandan Mondal_**  
+:email: [spandan.mondal@cern.ch](mailto:spandan.mondal@cern.ch), :computer: [@mondalspandan](https://github.com/mondalspandan)
+    
+**_Jyothsna Rani Komaragiri_**  
+:email: [jyothsna.rani.komaragiri@cern.ch](mailto:jyothsna.rani.komaragiri@cern.ch)
 
 Maintained by:
 
-**_Spandan Mondal, 2024_**  
+**_Irene Dutta, CMSDAS@FNAL 2025_**  
+:email: [irene.dutta@cern.ch](mailto:irene.dutta@cern.ch), :computer: [@irenedutta23](https://github.com/irenedutta23)
+    
+**_Spandan Mondal, HATS2024_**  
 :email: [spandan.mondal@cern.ch](mailto:spandan.mondal@cern.ch), :computer: [@mondalspandan](https://github.com/mondalspandan)
 
 **_Sebastian Wuchterl, CMS PO&DAS 2023_**  
