@@ -3,7 +3,7 @@
 Welcome to the Tagging Short Exercise for CMSDAS 2025!
 
 ## Intro
-A set of slides with introductory material, definitions, useful links is available on [Indico](https://indico.cern.ch/event/1443889/sessions/560661/attachments/2913418/5112216/HATS2024.pdf).
+A set of slides with introductory material and descriptions is available on [Indico](https://indico.cern.ch/event/1500035/contributions/6575350/attachments/3090659/5474676/CMSDAS-IITH.pdf).
 
 ### Option 1: Setup with CERN SWAN (recommended)
 
