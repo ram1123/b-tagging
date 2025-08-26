@@ -1,9 +1,9 @@
 # Tagging Short Exercise
 
-Welcome to the Tagging Short Exercise for CMSDAS 2025!
+Welcome to the Tagging Short Exercise for CMS Data Analysis School 2025 in Hamburg (CMSDAS Hamburg 2025)!
 
 ## Intro
-A set of slides with introductory material and descriptions is available on [Indico](https://indico.cern.ch/event/1500035/contributions/6575350/attachments/3090659/5474676/CMSDAS-IITH.pdf).
+A set of slides with introductory material and descriptions is available on [Indico](https://indico.cern.ch/event/1522042/sessions/609084/#20251014).
 
 ### Option 1: Setup with CERN SWAN (recommended)
 
@@ -17,7 +17,7 @@ Swan is a CERN project that lets a user play around with ipython/jupyter noteboo
 - Enter your new project directory with `cd SWAN_projects/CMSDAS2025`.
 - Now clone the exercise git with
 ```
-git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025IITH
+git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025HH
 ```
 - All set! Now you can go back to the other interactive SWAN browser tab of your browser and navigate into the subdirectories.
 
@@ -42,7 +42,7 @@ git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS202
 - Type
 ```shell
 cd b-tagging
-git checkout DAS2025
+git checkout DAS2025HH
 conda env create -f env.yml     #This will take a while
 python -m ipykernel install --user --name=FTAG-Tutorial
 ```
@@ -56,7 +56,7 @@ python -m ipykernel install --user --name=FTAG-Tutorial
   <summary>Click here if you cannot set things up on Purdue AF...</summary>
 Perform these initial steps for the setup at lxplus (e.g. after doing `ssh -l your-lxplus-username@lxplus.cern.ch` from your own machine):
 
-1. Get Miniconda (if you have not yet done so in another exercise). We recommend that you do this in your eos area i.e. `/eos/user/<u>/<username>/miniconda3`
+1. Get Miniconda (if you have not yet done so in another exercise). We recommend that you do this in your eos area i.e. `/eos/user/${USER:0:1}/$USER/miniconda3/miniconda3`
 ```shell
 wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
@@ -65,9 +65,9 @@ Special note: installation may take a while, therefore we recommend (if possible
 
 2. Checkout this repository into new directory (example directory given below for convenience)
 ```shell
-mkdir -p /eos/user/<u>/<username>/CMSDAS2025/Tagging
-cd /eos/user/<u>/<username>/CMSDAS2025/Tagging
-git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025  # Enter your CERN username and password when prompted
+mkdir -p /eos/user/${USER:0:1}/$USER/miniconda3/CMSDAS2025/Tagging
+cd /eos/user/${USER:0:1}/$USER/miniconda3/CMSDAS2025/Tagging
+git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025HH  # Enter your CERN username and password when prompted
 cd b-tagging
 ```
 
@@ -147,7 +147,7 @@ voms-proxy-init -voms cms -valid 192:00
 #### Checkout the code
 Open up a terminal and run the following command from your home area:
 ```bash
-git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025
+git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025HH
 ```
 
 On the left you should see the `b-tagging` directory you created. Click on it and then on the `notebooks` directory. 
@@ -172,11 +172,11 @@ Explore how performance depends on kinematic quantities related to the jet. This
 ## Contact
 This session:
 
-**_Spandan Mondal_**  
-:email: [spandan.mondal@cern.ch](mailto:spandan.mondal@cern.ch), :computer: [@mondalspandan](https://github.com/mondalspandan)
+**_Uttiya Sarkar_**  
+:email: [uttiya.sarkar@cern.ch](mailto:uttiya.sarkar@cern.ch), :computer: [@uttiyasarkar](https://github.com/uttiyasarkar)
     
-**_Jyothsna Rani Komaragiri_**  
-:email: [jyothsna.rani.komaragiri@cern.ch](mailto:jyothsna.rani.komaragiri@cern.ch)
+**_Philipp Gadow_**  
+:email: [philipp.gadow@cern.ch](mailto:philipp.gadow@cern.ch), :computer: [@philippgadow](https://github.com/philippgadow)
 
 Maintained by:
 
