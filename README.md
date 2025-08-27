@@ -186,6 +186,15 @@ Maintained by:
 **_Spandan Mondal, HATS2024_**  
 :email: [spandan.mondal@cern.ch](mailto:spandan.mondal@cern.ch), :computer: [@mondalspandan](https://github.com/mondalspandan)
 
+**_Jan van der Linden, PODAS2024_**  
+:email: [jan.vdlinden@cern.ch](mailto:jan.vdlinden@cern.ch), :computer: [@vanderli](https://github.com/vanderli)
+
+**_Denise Müller, PODAS2024_**  
+:email: [denise.muller@cern.ch](mailto:denise.muller@cern.ch), :computer: [@mullerd](https://github.com/mullerd)
+
+**_Sen Deng, PODAS2024_**  
+:email: [sen.deng@cern.ch](mailto:sen.deng@cern.ch), :computer: [@vanderli](https://github.com/sdeng)
+
 **_Sebastian Wuchterl, CMS PO&DAS 2023_**  
 :email: [sebastian.wuchterl@cern.ch](mailto:sebastian.wuchterl@cern.ch), :computer: [@SWuchterl](https://github.com/SWuchterl)
 
