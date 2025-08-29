@@ -3,7 +3,7 @@
 Welcome to the Tagging Short Exercise for CMS Data Analysis School 2025 in Hamburg (CMSDAS Hamburg 2025)!
 
 ## Intro
-A set of slides with introductory material and descriptions is available on [Indico](https://indico.cern.ch/event/1522042/sessions/609084/#20251014).
+A set of slides with introductory material and descriptions is available on [Indico](https://indico.cern.ch/event/1522042/).
 
 ### Option 1: Setup with CERN SWAN (recommended)
 
