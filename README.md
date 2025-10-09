@@ -16,8 +16,12 @@ Swan is a CERN project that lets a user play around with ipython/jupyter noteboo
 - The terminal should open in a new browser tab with your eos directory as the present working directory. Verify this with `pwd`.
 - Enter your new project directory with `cd SWAN_projects/CMSDAS2025`.
 - Now clone the exercise git with
-```
+```bash
 git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025HH
+```
+or alternatively (if you cannot access the git project for some reason) copy it
+```bash
+cp -r /afs/cern.ch/user/p/pgadow/public/b-tagging ./b-tagging 
 ```
 - All set! Now you can go back to the other interactive SWAN browser tab of your browser and navigate into the subdirectories.
 
