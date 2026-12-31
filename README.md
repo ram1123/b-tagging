@@ -14,7 +14,7 @@ If you come here independently, no need to worry. Start similar, pick the defaul
 ```shell
 mkdir -p ~/SWAN_projects/POG-Exercises
 cd ~/SWAN_projects/POG-Exercises
-git clone https://gitlab.cern.ch/cms-podas23/pog/b-tagging.git -b podas
+git clone https://github.com/ram1123/b-tagging.git -b podas
 ```
 2. Start ipython notebooks via SWAN  
 You can now go back to the browser tab you started with that holds your SWAN projects. Navigate to the recently cloned directory and open the individual exercises from the `notebooks` folder. -->
@@ -29,15 +29,14 @@ You can now go back to the browser tab you started with that holds your SWAN pro
 - Done! Your session is ready.
 
 - On the left panel, click on the "Git" icon. Then click on "Clone a Repository".
-- Paste this git path in the text box `https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git`.
-- Enter your CERN username and password in the prompt.
+- Paste this git path in the text box `https://github.com/ram1123/b-tagging.git`.
 - Go back to the file browser by clicking on the top "File Browser" icon in the left panel. You should now see a new `b-tagging` directory.
 
 - Open a terminal from the main workspace (under "Other").
 - Type
 ```shell
 cd b-tagging
-git checkout DAS2025
+git checkout DAS2027
 conda env create -f env.yml     #This will take a while
 python -m ipykernel install --user --name=FTAG-Tutorial
 ```
@@ -61,7 +60,7 @@ Special note: installation may take a while, therefore we recommend (if possible
 ```shell
 mkdir -p /eos/user/<u>/<username>/CMSDAS2025/Tagging
 cd /eos/user/<u>/<username>/CMSDAS2025/Tagging
-git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025  # Enter your CERN username and password when prompted
+git clone https://github.com/ram1123/b-tagging.git -b DAS2027
 cd b-tagging
 ```
 
@@ -140,7 +139,7 @@ voms-proxy-init -voms cms -valid 192:00
 #### Checkout the code
 Open up a terminal and run the following command from your home area:
 ```bash
-git clone https://gitlab.cern.ch/cms-analysis/cmsdas/pog/b-tagging.git -b DAS2025
+git clone https://github.com/ram1123/b-tagging.git -b DAS2027
 ```
 
 On the left you should see the `b-tagging` directory you created. Click on it and then on the `notebooks` directory. 
